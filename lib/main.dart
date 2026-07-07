@@ -55,7 +55,7 @@ Future<void> main() async {
 
     const windowOptions = WindowOptions(
       size: Size(1000, 720),
-      minimumSize: Size(380, 600),
+      minimumSize: Size(380, 480),
       center: true,
       title: 'Todo Drift',
     );
